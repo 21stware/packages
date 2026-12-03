@@ -1,0 +1,27 @@
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Thu, 03 Dec 2026 15:33:51 +0000
+Label: bowel
+Origin: bowel
+Suite: stable
+MD5Sum:
+ e6e0ba9413d688155b1147075312c625             1242 main/binary-amd64/Packages
+ a5008a1901081bb875cea9a9de26d4b5              635 main/binary-amd64/Packages.gz
+ 7090c4dade461e964288c1dbdda526ef             1242 main/binary-arm64/Packages
+ 8fcd284ef414987122bee1f77b6d15cc              634 main/binary-arm64/Packages.gz
+SHA1:
+ 049e3fdb67187fcee4935731cde02ba42fe58f9b             1242 main/binary-amd64/Packages
+ 329bbb69fd45596a3acc25f90cd63df4271c252e              635 main/binary-amd64/Packages.gz
+ c926cf2b1590ab5a0c452b9478d8600fde162102             1242 main/binary-arm64/Packages
+ 21f2819bab911cc8ac14e2148ce9285b5fb8986b              634 main/binary-arm64/Packages.gz
+SHA256:
+ dd34d5797dc2b448c47b164efdf2b44b38138905e9cbe441d5d9283c7fc4b5cd             1242 main/binary-amd64/Packages
+ 0e995ba694df50ba0a36fa5001a64ab54b8c7beedacdfb7144baafbd2aea6904              635 main/binary-amd64/Packages.gz
+ 2bd9f269dca162e0fb20fe911a0a87104fb7ce7b88ec85e618ddac1b061e27e2             1242 main/binary-arm64/Packages
+ 2cd0f034866f479991e62c11be1964eb31cb97acb4133c4306526f837ef6a0b7              634 main/binary-arm64/Packages.gz
+SHA512:
+ 6d0b4a578285ac7d138ad23b5cb9649789d1a018273d9b22f2ac82f8aaccb809ff0ead88338dbb5b629174dba03258110c847680352aeb41d7f01f7d27341bee             1242 main/binary-amd64/Packages
+ be523b0242b7b6b4f5e2f041ee5bd0f8a7159c5b7b9bb0df1501a3126022eacba5578d5d9af84ac9ca74534f863dd7a5ee8d789af430e71e509f4ec218ab9abf              635 main/binary-amd64/Packages.gz
+ 9e9d0c0d4119242115f387d94acaa291e8ca248e11344eccbb547c5ed198a2268faba6d8c3bffbd70c4f377a108dc3644c874148d580189e1284d154fa9ee2fd             1242 main/binary-arm64/Packages
+ 928e1eed4a48a9c53b979b8f572d5586bc9d5a58515b5ef062e0c58422256f57f2d552380f4a353977c95aec050a8cd83d8e287bc65eaeb4b9b40da4daebadcb              634 main/binary-arm64/Packages.gz
