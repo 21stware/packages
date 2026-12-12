@@ -1,0 +1,36 @@
+Package: bowel
+Architecture: amd64
+Version: 0.5.3
+Priority: optional
+Section: utils
+Maintainer: bowel
+Installed-Size: 108581
+Depends: libgtk-4-1 (>= 4.14)
+Recommends: libsecret-1-0, libayatana-appindicator3-1
+Filename: pool/main/b/bowel/bowel_0.5.3_amd64.deb
+Size: 42502750
+MD5sum: 1f3d41eadd4eb8d1359b4f83c50b1edb
+SHA1: 29ef2eea2c1047eb29956a17e5f0f19f17374f9a
+SHA256: 4768ca30944436f73abece6abd34749103861324bc2f5e17cfce3df7e21f9b49
+SHA512: 01f115faa46b293dfac055ee19af54e66da729df40a3e1d5c5aadd682f3526c9877ece91f57e5a560897cbcb65a9e861398841829da55bd571b8ad5446e23e91
+Description: A desktop client for mihomo
+ bowel is a desktop application.
+
+Package: bowel
+Architecture: amd64
+Version: 0.5.4
+Priority: optional
+Section: utils
+Maintainer: bowel
+Installed-Size: 108695
+Depends: libgtk-4-1 (>= 4.14)
+Recommends: libsecret-1-0, libayatana-appindicator3-1
+Filename: pool/main/b/bowel/bowel_0.5.4_amd64.deb
+Size: 42551484
+MD5sum: 8cfb3ac53e22887397485513bf9408f8
+SHA1: db99e0c76291d1c5d23b2e179bce6525fb7f2bb4
+SHA256: 37bff5da5256979cd1ac6d73bd676ff6273ed0e6fd8a03f3a9bd0ef1caf0b3c9
+SHA512: dc54f05eaccd4381d56a207fc5c2674c8cd67a348ff7e6f541ab7c1f0cc458c66e44e18995911248c14703e05610844f13d60cf94f5c9943a3bf94b88b832aeb
+Description: A desktop client for mihomo
+ bowel is a desktop application.
+
