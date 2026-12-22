@@ -1,0 +1,46 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Tue, 22 Dec 2026 11:49:49 +0000
+Label: bowel
+Origin: bowel
+Suite: stable
+MD5Sum:
+ bb9062f88db9a089ec4375d88bd308ad             1298 main/binary-amd64/Packages
+ 65587c5bf2f2b164f809f73e4e994037              656 main/binary-amd64/Packages.gz
+ 55727b6275c16c922b9b214f0a7458ce             1298 main/binary-arm64/Packages
+ 8e95bfe8dab78d4ae74cf7e85175779a              661 main/binary-arm64/Packages.gz
+SHA1:
+ d86adc28c11871d4da6b384867ec8b7b653d1ae0             1298 main/binary-amd64/Packages
+ a3a3d8fbcc68fb12719e34bd2275aad7038bb4c4              656 main/binary-amd64/Packages.gz
+ 1bd9e6706279d21ac033f72dde571d9e25ec64f2             1298 main/binary-arm64/Packages
+ f9b3a8c2e170a755d37bd20d79dad3816327e07b              661 main/binary-arm64/Packages.gz
+SHA256:
+ dd0c9f164409c352afca93e4cfeb4b94908115c3493e0ad5701bed016dc5d02d             1298 main/binary-amd64/Packages
+ ba9b685d0e73251cf7dd9b396dd0ed1f29a48c4dc0a6a06cc86abc8cc3d2f457              656 main/binary-amd64/Packages.gz
+ 268d68cc64c65b37e8d43bfb21e768ecb4693897b1bbd515610dcc913d8043d3             1298 main/binary-arm64/Packages
+ c08e2ae1c2be7e73ec67fa28f6ef26e5ad4510c134ddb8e12c19e379f41e797a              661 main/binary-arm64/Packages.gz
+SHA512:
+ 528dad564c9a5f5d5faabbac0c0233c9986a698911b8632210541d945fe1a58ff5d2c3dbb5e56b52d6dc5d77572d672da22f26ae22cc7416725f2247c61a6df4             1298 main/binary-amd64/Packages
+ 5a18ddd1f799f93a93db0cdd47cadf84e94556e4167f67f8583a9fae9de516f0188c3f9f94722b9d8334047c0621b940f9374d56c33ccf990563b25a8473dcec              656 main/binary-amd64/Packages.gz
+ d12ee5393e07158fc0d46ea1d584d0b2b7620b154063afb7d041ef58e97e7acb9c31f5266e85dcf98744650399d18b43aa519723d5033c9955208f15f5f7d539             1298 main/binary-arm64/Packages
+ d101ea426198f43b1a0a1de7ab523955ef98d2ca011afd6364c960a9cd43e1996e1966c54b14e119a2393c95889071d9c2b0ba94425e64df2fe804e84c85729e              661 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEO0MNwJil5Xapro73E6VYEkxMDlgFAmsqY90ACgkQE6VYEkxM
+DljW8w//f46eyAYp6lfBNpNZ5DndW03duVQTrFwLRC0+eR4nCoqD4f0T9z+kEuPP
+5BWQZtKSyaa/0z4k5tMBeOEPiuQYcDEaxGhpWtcAAgkAGVqYZoUxQBg34cu17tgp
+O0yx7U7uYIOQz9sy3Ap2IlgXFQSVFIATDam7ELDZWa4PwSqZHkZ018i6oxi7ln/H
+x8Cyb/A13oVWgnAdHs4ZN+uKrmTjW2ecLunOX8uoeo82AkrxNnO9mzT3W+MtGIz/
+Ta8TFSBIH73ZtUPkvdB1BbPULFGkkwNdG1t+tDWQnsKQ9jpJVjCfpg3vTiNm7g2d
+11Oqn9EtWmMQMqRG4VrqScNH+apAmg1bvL9Y4elompsVkru/fvwCMA0UpyAqLfHp
+ZtAADNKrqEEAbM0x/FmhmKcij9AZzePc33xgzHfpOJIPip2EXrFb+BgsygU4aF0x
+FVqk+FQLSdFkjjin5M1+i/p3iq40Srl6PnFxZp/ShDDheoKc5vwA1/AbwVMAJ0i1
+GmMvoNnLvLZACm7qFa9M7Dj58seTF8VUCArCy6IHkKfo3wj9Wt/DmEqis8tMbGeZ
+yNIvLDWVot/5gR6X7FSmGmSdOelaD8iiyENzrMQNzrdUFE/FkNB6Fmkzsz/cNOof
+CD78uS7cJpmK9YjG1LttXMrlai5WFH6Hz/Xnx3OkSftrNTY68Tg=
+=WN95
+-----END PGP SIGNATURE-----
